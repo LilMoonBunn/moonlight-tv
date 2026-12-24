@@ -1,0 +1,3 @@
+{"station_conf":{"network_name":"Guide","network_long_name":"TV Guide","network_type":"guide","channel_number":1,
+"messages":["The VCR\nTV Guide"],"images":["runtime/logo_images/gold42.png"],"play_sound":false,
+"fullscreen":true,"width":800,"height":600,"scroll_speed":1.0}}

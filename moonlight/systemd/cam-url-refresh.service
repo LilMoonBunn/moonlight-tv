@@ -1,0 +1,10 @@
+[Unit]
+Description=Keep resolved cam stream URLs fresh for instant channel flips
+
+[Service]
+ExecStart=/usr/bin/python3 %h/.local/bin/cam-url-refresh.py
+Restart=always
+RestartSec=30
+
+[Install]
+WantedBy=default.target

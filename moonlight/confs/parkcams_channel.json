@@ -1,0 +1,61 @@
+{
+  "station_conf": {
+    "network_name": "AmericaTheBeautiful",
+    "network_long_name": "America the Beautiful",
+    "network_type": "streaming",
+    "channel_number": 10,
+    "streams": [
+      {
+        "url": "https://www.youtube.com/watch?v=uLgdUiT9WZQ",
+        "duration": 300,
+        "title": "Katmai, Dumpling Mountain Live Cam"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=DCEmLAn1mmk",
+        "duration": 300,
+        "title": "Yosemite Live Cam"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=XhBUrjhJm1A",
+        "duration": 300,
+        "title": "Grand Teton Live Cam"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=_2DJ94GGUcg",
+        "duration": 300,
+        "title": "Yellowstone Live Cam"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=AylWnPkXd-U",
+        "duration": 300,
+        "title": "Acadia Live Cam"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=mfm9cjg6Khw",
+        "duration": 300,
+        "title": "Katmai, Naknek River Live Cam"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=vk62QErdX4Q",
+        "duration": 300,
+        "title": "Yosemite Falls Live Cam"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=XhBUrjhJm1A",
+        "duration": 300,
+        "title": "Grand Teton Live Cam"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=_2DJ94GGUcg",
+        "duration": 300,
+        "title": "Yellowstone Live Cam"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=AylWnPkXd-U",
+        "duration": 300,
+        "title": "Acadia Live Cam"
+      }
+    ],
+    "rotate_by_time": true
+  }
+}

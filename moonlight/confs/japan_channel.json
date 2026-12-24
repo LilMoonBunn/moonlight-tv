@@ -1,0 +1,131 @@
+{
+  "station_conf": {
+    "network_name": "Japan",
+    "network_long_name": "日本ライブカメラ",
+    "network_type": "streaming",
+    "channel_number": 11,
+    "rotate_by_time": true,
+    "streams": [
+      {
+        "url": "https://www.youtube.com/watch?v=L-OvwDX8fpY",
+        "duration": 120,
+        "title": "沖縄 大宜味村 ライブカメラ"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=oOGLOLR8VKw",
+        "duration": 120,
+        "title": "長崎港 ライブカメラ"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=yETDDgrE2E4",
+        "duration": 120,
+        "title": "福岡 博多駅前 ライブカメラ"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=PeElJClXtzE",
+        "duration": 120,
+        "title": "鹿児島 桜島 ライブカメラ"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=ihLs7YihtSM",
+        "duration": 120,
+        "title": "広島 宮島 ライブカメラ"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=6OgYfTMOmhY",
+        "duration": 120,
+        "title": "大阪 道頓堀 ライブカメラ"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=-nSBtuB98FM",
+        "duration": 120,
+        "title": "京都 清水寺 ライブカメラ"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=TJsy_Z7wgPs",
+        "duration": 120,
+        "title": "名古屋 久屋大通公園 ライブカメラ"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=1cnReFAU04k",
+        "duration": 120,
+        "title": "富士山 河口湖 ライブカメラ"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=F5WdUg_4KYY",
+        "duration": 120,
+        "title": "横浜 みなとみらい ライブカメラ"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=dfVK7ld38Ys",
+        "duration": 120,
+        "title": "東京 渋谷スクランブル交差点 ライブカメラ"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=T8K4Lp_AY9s",
+        "duration": 120,
+        "title": "札幌 すすきの交差点 ライブカメラ"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=5ZIw5x5jnQg",
+        "duration": 120,
+        "title": "沖縄 本部町 備瀬 ライブカメラ"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=oOGLOLR8VKw",
+        "duration": 120,
+        "title": "長崎港 ライブカメラ"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=iy8A4LMT_TU",
+        "duration": 120,
+        "title": "福岡 中洲 ライブカメラ"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=SWVZ3TVEMuk",
+        "duration": 120,
+        "title": "鹿児島 桜島 ライブカメラ"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=ihLs7YihtSM",
+        "duration": 120,
+        "title": "広島 宮島 ライブカメラ"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=SBZ2KTUSsSA",
+        "duration": 120,
+        "title": "大阪 道頓堀 ライブカメラ"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=2WB7nCKjijg",
+        "duration": 120,
+        "title": "京都 嵐山 渡月橋 ライブカメラ"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=TJsy_Z7wgPs",
+        "duration": 120,
+        "title": "名古屋 久屋大通公園 ライブカメラ"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=ZWiRpUCPH8k",
+        "duration": 120,
+        "title": "富士山 新倉山浅間公園 ライブカメラ"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=F5WdUg_4KYY",
+        "duration": 120,
+        "title": "横浜 みなとみらい ライブカメラ"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=_k-5U7IeK8g",
+        "duration": 120,
+        "title": "東京 東京湾 ライブカメラ"
+      },
+      {
+        "url": "https://www.youtube.com/watch?v=TPIzbMwlrOI",
+        "duration": 120,
+        "title": "札幌 狸小路 ライブカメラ"
+      }
+    ]
+  }
+}

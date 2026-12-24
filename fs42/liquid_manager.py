@@ -1,5 +1,6 @@
 import datetime
 import logging
+import time
 
 from fs42.station_manager import StationManager
 from fs42.liquid_blocks import LiquidBlock, BlockPlanEntry
@@ -169,7 +170,12 @@ class LiquidManager(object):
         # get the station conf
 
         # get an entry
-        conf_streams = station_conf["streams"]
+        conf_streams = list(station_conf["streams"])
+        if station_conf.get("rotate_by_time") and conf_streams:
+            # keep the loop order, but start tuning in at wherever the "tour" would be by the clock
+            slot = max(1, int(conf_streams[0]["duration"]))
+            k = int(time.time() // slot) % len(conf_streams)
+            conf_streams = conf_streams[k:] + conf_streams[:k]
         block_plan = []
         for stream in conf_streams:
             bpe = BlockPlanEntry(stream["url"], 0, stream["duration"], is_stream=True, content_type="stream", media_type=stream.get("media_type", "video"))

@@ -1,0 +1,9 @@
+{
+  "station_conf": {
+    "network_name": "OnDemand",
+    "network_long_name": "On Demand",
+    "network_type": "executable",
+    "channel_number": 2,
+    "executable_command": "__HOME__/FieldStation42/env/bin/python3 __HOME__/.local/bin/ondemand.py"
+  }
+}

@@ -434,7 +434,10 @@ class GuideApp(tk.Tk):
 
     def tick(self):
         if self.queue and self.queue.qsize() > 0:
-            msg = self.queue.get_nowait()
+            try:
+                msg = self.queue.get(timeout=0.2)
+            except Exception:  # message not readable yet: try again on the next tick
+                msg = None
             if msg == GuideCommands.hide_window:
                 print("Guide window is shutting down now.")
                 self.destroy()
@@ -442,12 +445,23 @@ class GuideApp(tk.Tk):
         self.after(250, self.tick)
 
 
-def guide_channel_runner(user_conf, queue):
+def guide_channel_runner_classic(user_conf, queue):
     app = GuideApp(user_conf, queue)
     AdFrame(app, app.get_conf())
     ScheduleFrame(app, app.get_conf())
 
     app.mainloop()
+
+
+def guide_channel_runner(user_conf, queue):
+    try:
+        from fs42.guide_crt import run as crt_run
+        crt_run(user_conf, queue)
+    except Exception as e:  # never leave the TV without a guide
+        import traceback
+        traceback.print_exc()
+        print("CRT guide failed, falling back to the classic guide:", e)
+        guide_channel_runner_classic(user_conf, queue)
 
 
 if __name__ == "__main__":

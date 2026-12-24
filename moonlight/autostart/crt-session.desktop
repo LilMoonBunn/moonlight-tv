@@ -1,0 +1,5 @@
+[Desktop Entry]
+Type=Application
+Name=CRT session setup
+Exec=sh -c '~/.local/bin/crt-session-start.sh'
+OnlyShowIn=XFCE;

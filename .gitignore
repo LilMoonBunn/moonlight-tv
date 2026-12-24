@@ -185,3 +185,18 @@ hls/
 web_urls/
 
 .fuse_hidden*
+
+# Moonlight TV: keep the overlay templates that the upstream patterns above would hide
+!moonlight/confs/
+!moonlight/confs/*.json
+
+# never publish media or personal files
+*.mp4
+*.mkv
+*.webm
+*.vtt
+*.mp3
+*.tgz
+guide_desc.json
+show_info.json
+movie_years.json

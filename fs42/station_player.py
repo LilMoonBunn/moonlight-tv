@@ -191,7 +191,7 @@ class StationPlayer:
                 fs=True,
                 idle=True,
                 force_window=True,
-                script_opts="osc-idlescreen=no",
+                script_opts="osc-idlescreen=no,ytdl_hook-ytdl_path=" + os.path.expanduser("~/.local/bin/yt-dlp-cached"),
                 hr_seek="yes",
             )
 

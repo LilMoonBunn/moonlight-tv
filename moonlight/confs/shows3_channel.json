@@ -1,0 +1,1041 @@
+{
+  "station_conf": {
+    "network_name": "Shows3",
+    "network_long_name": "My Channel 3",
+    "channel_number": 7,
+    "network_type": "standard",
+    "schedule_increment": 30,
+    "break_strategy": "end",
+    "break_duration": 60,
+    "commercial_free": true,
+    "content_dir": "__HOME__/fs42-lib",
+    "bump_dir": "bump",
+    "clip_shows": {},
+    "sign_off_video": "runtime/signoff.mp4",
+    "off_air_video": "runtime/off_air_pattern.mp4",
+    "standby_image": "runtime/standby.png",
+    "be_right_back_media": "runtime/brb.png",
+    "monday": {
+      "0": {
+        "tags": "myshow_a",
+        "sequence": "myshow_a",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "1": {
+        "tags": "myshow_b",
+        "sequence": "myshow_b",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "2": {
+        "tags": "myshow_c",
+        "sequence": "myshow_c",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "3": {
+        "tags": "myshow_a",
+        "sequence": "myshow_a",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "4": {
+        "tags": "myshow_b",
+        "sequence": "myshow_b",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "5": {
+        "tags": "myshow_c",
+        "sequence": "myshow_c",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "6": {
+        "tags": "myshow_a",
+        "sequence": "myshow_a",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "7": {
+        "tags": "myshow_b",
+        "sequence": "myshow_b",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "8": {
+        "tags": "myshow_c",
+        "sequence": "myshow_c",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "9": {
+        "tags": "myshow_a",
+        "sequence": "myshow_a",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "10": {
+        "tags": "myshow_b",
+        "sequence": "myshow_b",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "11": {
+        "tags": "myshow_c",
+        "sequence": "myshow_c",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "12": {
+        "tags": "myshow_a",
+        "sequence": "myshow_a",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "13": {
+        "tags": "myshow_b",
+        "sequence": "myshow_b",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "14": {
+        "tags": "myshow_c",
+        "sequence": "myshow_c",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "15": {
+        "tags": "myshow_a",
+        "sequence": "myshow_a",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "16": {
+        "tags": "myshow_b",
+        "sequence": "myshow_b",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "17": {
+        "tags": "myshow_c",
+        "sequence": "myshow_c",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "18": {
+        "tags": "myshow_a",
+        "sequence": "myshow_a",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "19": {
+        "tags": "myshow_b",
+        "sequence": "myshow_b",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "20": {
+        "tags": "myshow_c",
+        "sequence": "myshow_c",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "21": {
+        "tags": "myshow_a",
+        "sequence": "myshow_a",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "22": {
+        "tags": "myshow_b",
+        "sequence": "myshow_b",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "23": {
+        "tags": "myshow_c",
+        "sequence": "myshow_c",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      }
+    },
+    "tuesday": {
+      "0": {
+        "tags": "myshow_a",
+        "sequence": "myshow_a",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "1": {
+        "tags": "myshow_b",
+        "sequence": "myshow_b",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "2": {
+        "tags": "myshow_c",
+        "sequence": "myshow_c",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "3": {
+        "tags": "myshow_a",
+        "sequence": "myshow_a",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "4": {
+        "tags": "myshow_b",
+        "sequence": "myshow_b",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "5": {
+        "tags": "myshow_c",
+        "sequence": "myshow_c",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "6": {
+        "tags": "myshow_a",
+        "sequence": "myshow_a",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "7": {
+        "tags": "myshow_b",
+        "sequence": "myshow_b",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "8": {
+        "tags": "myshow_c",
+        "sequence": "myshow_c",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "9": {
+        "tags": "myshow_a",
+        "sequence": "myshow_a",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "10": {
+        "tags": "myshow_b",
+        "sequence": "myshow_b",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "11": {
+        "tags": "myshow_c",
+        "sequence": "myshow_c",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "12": {
+        "tags": "myshow_a",
+        "sequence": "myshow_a",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "13": {
+        "tags": "myshow_b",
+        "sequence": "myshow_b",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "14": {
+        "tags": "myshow_c",
+        "sequence": "myshow_c",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "15": {
+        "tags": "myshow_a",
+        "sequence": "myshow_a",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "16": {
+        "tags": "myshow_b",
+        "sequence": "myshow_b",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "17": {
+        "tags": "myshow_c",
+        "sequence": "myshow_c",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "18": {
+        "tags": "myshow_a",
+        "sequence": "myshow_a",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "19": {
+        "tags": "myshow_b",
+        "sequence": "myshow_b",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "20": {
+        "tags": "myshow_c",
+        "sequence": "myshow_c",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "21": {
+        "tags": "myshow_a",
+        "sequence": "myshow_a",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "22": {
+        "tags": "myshow_b",
+        "sequence": "myshow_b",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "23": {
+        "tags": "myshow_c",
+        "sequence": "myshow_c",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      }
+    },
+    "wednesday": {
+      "0": {
+        "tags": "myshow_a",
+        "sequence": "myshow_a",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "1": {
+        "tags": "myshow_b",
+        "sequence": "myshow_b",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "2": {
+        "tags": "myshow_c",
+        "sequence": "myshow_c",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "3": {
+        "tags": "myshow_a",
+        "sequence": "myshow_a",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "4": {
+        "tags": "myshow_b",
+        "sequence": "myshow_b",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "5": {
+        "tags": "myshow_c",
+        "sequence": "myshow_c",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "6": {
+        "tags": "myshow_a",
+        "sequence": "myshow_a",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "7": {
+        "tags": "myshow_b",
+        "sequence": "myshow_b",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "8": {
+        "tags": "myshow_c",
+        "sequence": "myshow_c",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "9": {
+        "tags": "myshow_a",
+        "sequence": "myshow_a",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "10": {
+        "tags": "myshow_b",
+        "sequence": "myshow_b",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "11": {
+        "tags": "myshow_c",
+        "sequence": "myshow_c",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "12": {
+        "tags": "myshow_a",
+        "sequence": "myshow_a",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "13": {
+        "tags": "myshow_b",
+        "sequence": "myshow_b",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "14": {
+        "tags": "myshow_c",
+        "sequence": "myshow_c",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "15": {
+        "tags": "myshow_a",
+        "sequence": "myshow_a",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "16": {
+        "tags": "myshow_b",
+        "sequence": "myshow_b",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "17": {
+        "tags": "myshow_c",
+        "sequence": "myshow_c",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "18": {
+        "tags": "myshow_a",
+        "sequence": "myshow_a",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "19": {
+        "tags": "myshow_b",
+        "sequence": "myshow_b",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "20": {
+        "tags": "myshow_c",
+        "sequence": "myshow_c",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "21": {
+        "tags": "myshow_a",
+        "sequence": "myshow_a",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "22": {
+        "tags": "myshow_b",
+        "sequence": "myshow_b",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "23": {
+        "tags": "myshow_c",
+        "sequence": "myshow_c",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      }
+    },
+    "thursday": {
+      "0": {
+        "tags": "myshow_a",
+        "sequence": "myshow_a",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "1": {
+        "tags": "myshow_b",
+        "sequence": "myshow_b",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "2": {
+        "tags": "myshow_c",
+        "sequence": "myshow_c",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "3": {
+        "tags": "myshow_a",
+        "sequence": "myshow_a",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "4": {
+        "tags": "myshow_b",
+        "sequence": "myshow_b",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "5": {
+        "tags": "myshow_c",
+        "sequence": "myshow_c",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "6": {
+        "tags": "myshow_a",
+        "sequence": "myshow_a",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "7": {
+        "tags": "myshow_b",
+        "sequence": "myshow_b",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "8": {
+        "tags": "myshow_c",
+        "sequence": "myshow_c",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "9": {
+        "tags": "myshow_a",
+        "sequence": "myshow_a",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "10": {
+        "tags": "myshow_b",
+        "sequence": "myshow_b",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "11": {
+        "tags": "myshow_c",
+        "sequence": "myshow_c",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "12": {
+        "tags": "myshow_a",
+        "sequence": "myshow_a",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "13": {
+        "tags": "myshow_b",
+        "sequence": "myshow_b",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "14": {
+        "tags": "myshow_c",
+        "sequence": "myshow_c",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "15": {
+        "tags": "myshow_a",
+        "sequence": "myshow_a",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "16": {
+        "tags": "myshow_b",
+        "sequence": "myshow_b",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "17": {
+        "tags": "myshow_c",
+        "sequence": "myshow_c",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "18": {
+        "tags": "myshow_a",
+        "sequence": "myshow_a",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "19": {
+        "tags": "myshow_b",
+        "sequence": "myshow_b",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "20": {
+        "tags": "myshow_c",
+        "sequence": "myshow_c",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "21": {
+        "tags": "myshow_a",
+        "sequence": "myshow_a",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "22": {
+        "tags": "myshow_b",
+        "sequence": "myshow_b",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "23": {
+        "tags": "myshow_c",
+        "sequence": "myshow_c",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      }
+    },
+    "friday": {
+      "0": {
+        "tags": "myshow_a",
+        "sequence": "myshow_a",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "1": {
+        "tags": "myshow_b",
+        "sequence": "myshow_b",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "2": {
+        "tags": "myshow_c",
+        "sequence": "myshow_c",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "3": {
+        "tags": "myshow_a",
+        "sequence": "myshow_a",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "4": {
+        "tags": "myshow_b",
+        "sequence": "myshow_b",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "5": {
+        "tags": "myshow_c",
+        "sequence": "myshow_c",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "6": {
+        "tags": "myshow_a",
+        "sequence": "myshow_a",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "7": {
+        "tags": "myshow_b",
+        "sequence": "myshow_b",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "8": {
+        "tags": "myshow_c",
+        "sequence": "myshow_c",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "9": {
+        "tags": "myshow_a",
+        "sequence": "myshow_a",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "10": {
+        "tags": "myshow_b",
+        "sequence": "myshow_b",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "11": {
+        "tags": "myshow_c",
+        "sequence": "myshow_c",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "12": {
+        "tags": "myshow_a",
+        "sequence": "myshow_a",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "13": {
+        "tags": "myshow_b",
+        "sequence": "myshow_b",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "14": {
+        "tags": "myshow_c",
+        "sequence": "myshow_c",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "15": {
+        "tags": "myshow_a",
+        "sequence": "myshow_a",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "16": {
+        "tags": "myshow_b",
+        "sequence": "myshow_b",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "17": {
+        "tags": "myshow_c",
+        "sequence": "myshow_c",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "18": {
+        "tags": "myshow_a",
+        "sequence": "myshow_a",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "19": {
+        "tags": "myshow_b",
+        "sequence": "myshow_b",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "20": {
+        "tags": "myshow_c",
+        "sequence": "myshow_c",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "21": {
+        "tags": "myshow_a",
+        "sequence": "myshow_a",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "22": {
+        "tags": "myshow_b",
+        "sequence": "myshow_b",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "23": {
+        "tags": "myshow_c",
+        "sequence": "myshow_c",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      }
+    },
+    "saturday": {
+      "0": {
+        "tags": "myshow_a",
+        "sequence": "myshow_a",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "1": {
+        "tags": "myshow_b",
+        "sequence": "myshow_b",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "2": {
+        "tags": "myshow_c",
+        "sequence": "myshow_c",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "3": {
+        "tags": "myshow_a",
+        "sequence": "myshow_a",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "4": {
+        "tags": "myshow_b",
+        "sequence": "myshow_b",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "5": {
+        "tags": "myshow_c",
+        "sequence": "myshow_c",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "6": {
+        "tags": "myshow_a",
+        "sequence": "myshow_a",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "7": {
+        "tags": "myshow_b",
+        "sequence": "myshow_b",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "8": {
+        "tags": "myshow_c",
+        "sequence": "myshow_c",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "9": {
+        "tags": "myshow_a",
+        "sequence": "myshow_a",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "10": {
+        "tags": "myshow_b",
+        "sequence": "myshow_b",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "11": {
+        "tags": "myshow_c",
+        "sequence": "myshow_c",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "12": {
+        "tags": "myshow_a",
+        "sequence": "myshow_a",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "13": {
+        "tags": "myshow_b",
+        "sequence": "myshow_b",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "14": {
+        "tags": "myshow_c",
+        "sequence": "myshow_c",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "15": {
+        "tags": "myshow_a",
+        "sequence": "myshow_a",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "16": {
+        "tags": "myshow_b",
+        "sequence": "myshow_b",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "17": {
+        "tags": "myshow_c",
+        "sequence": "myshow_c",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "18": {
+        "tags": "myshow_a",
+        "sequence": "myshow_a",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "19": {
+        "tags": "myshow_b",
+        "sequence": "myshow_b",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "20": {
+        "tags": "myshow_c",
+        "sequence": "myshow_c",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "21": {
+        "tags": "myshow_a",
+        "sequence": "myshow_a",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "22": {
+        "tags": "myshow_b",
+        "sequence": "myshow_b",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "23": {
+        "tags": "myshow_c",
+        "sequence": "myshow_c",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      }
+    },
+    "sunday": {
+      "0": {
+        "tags": "myshow_a",
+        "sequence": "myshow_a",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "1": {
+        "tags": "myshow_b",
+        "sequence": "myshow_b",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "2": {
+        "tags": "myshow_c",
+        "sequence": "myshow_c",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "3": {
+        "tags": "myshow_a",
+        "sequence": "myshow_a",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "4": {
+        "tags": "myshow_b",
+        "sequence": "myshow_b",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "5": {
+        "tags": "myshow_c",
+        "sequence": "myshow_c",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "6": {
+        "tags": "myshow_a",
+        "sequence": "myshow_a",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "7": {
+        "tags": "myshow_b",
+        "sequence": "myshow_b",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "8": {
+        "tags": "myshow_c",
+        "sequence": "myshow_c",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "9": {
+        "tags": "myshow_a",
+        "sequence": "myshow_a",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "10": {
+        "tags": "myshow_b",
+        "sequence": "myshow_b",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "11": {
+        "tags": "myshow_c",
+        "sequence": "myshow_c",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "12": {
+        "tags": "myshow_a",
+        "sequence": "myshow_a",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "13": {
+        "tags": "myshow_b",
+        "sequence": "myshow_b",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "14": {
+        "tags": "myshow_c",
+        "sequence": "myshow_c",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "15": {
+        "tags": "myshow_a",
+        "sequence": "myshow_a",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "16": {
+        "tags": "myshow_b",
+        "sequence": "myshow_b",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "17": {
+        "tags": "myshow_c",
+        "sequence": "myshow_c",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "18": {
+        "tags": "myshow_a",
+        "sequence": "myshow_a",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "19": {
+        "tags": "myshow_b",
+        "sequence": "myshow_b",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "20": {
+        "tags": "myshow_c",
+        "sequence": "myshow_c",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "21": {
+        "tags": "myshow_a",
+        "sequence": "myshow_a",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "22": {
+        "tags": "myshow_b",
+        "sequence": "myshow_b",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      },
+      "23": {
+        "tags": "myshow_c",
+        "sequence": "myshow_c",
+        "sequence_start": 0.0,
+        "sequence_end": 1.0
+      }
+    }
+  }
+}

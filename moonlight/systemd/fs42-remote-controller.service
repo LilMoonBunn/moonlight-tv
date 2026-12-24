@@ -1,0 +1,15 @@
+[Unit]
+Description=FieldStation42 Remote Controller
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=%h/FieldStation42
+ExecStart=%h/FieldStation42/env/bin/python3 fs42/pi/remote_controller.py
+Restart=on-failure
+RestartSec=10
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=default.target

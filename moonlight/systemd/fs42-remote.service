@@ -1,0 +1,12 @@
+[Unit]
+Description=G60S remote control for FieldStation42
+After=graphical-session.target
+PartOf=graphical-session.target
+
+[Service]
+ExecStart=/usr/bin/python3 %h/.local/bin/fs42-remote.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=graphical-session.target

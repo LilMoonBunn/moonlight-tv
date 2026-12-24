@@ -1,0 +1,50 @@
+#!/usr/bin/env python3
+"""Drop-in for yt-dlp as mpv's ytdl_path. For YouTube watch URLs, mpv's `-J` lookups are answered from a cache
+(~/.cache/yt-cams) that cam-url-refresh.py keeps fresh, which skips ~1.5 s of yt-dlp work on every channel flip.
+Anything else (or a miss / stale entry) goes to the real yt-dlp, and a good answer is saved for next time."""
+import hashlib, os, subprocess, sys, time
+REAL = os.path.expanduser("~/yt-env/bin/yt-dlp")
+CACHE = os.path.expanduser("~/.cache/yt-cams")
+TTL = 3 * 3600   # googlevideo manifest links last ~6 h
+
+
+def path_for(url):
+    return os.path.join(CACHE, hashlib.sha1(url.encode()).hexdigest() + ".json")
+
+
+def fresh(p):
+    try:
+        return os.path.getsize(p) > 100 and time.time() - os.path.getmtime(p) < TTL
+    except OSError:
+        return False
+
+
+def run_real(args):
+    return subprocess.run([REAL] + args, stdout=subprocess.PIPE, stderr=subprocess.PIPE)
+
+
+def save(p, data):
+    os.makedirs(CACHE, exist_ok=True)
+    tmp = p + ".tmp%d" % os.getpid()
+    with open(tmp, "wb") as f:
+        f.write(data)
+    os.replace(tmp, p)
+
+
+def main():
+    args = sys.argv[1:]
+    url = args[-1] if args else ""
+    cacheable = "-J" in args and url.startswith("http") and ("youtube.com/watch" in url or "youtu.be/" in url)
+    if cacheable:
+        p = path_for(url)
+        if fresh(p):
+            sys.stdout.buffer.write(open(p, "rb").read()); return 0
+    r = run_real(args)
+    if cacheable and r.returncode == 0 and len(r.stdout) > 100:
+        save(path_for(url), r.stdout)
+    sys.stdout.buffer.write(r.stdout); sys.stderr.buffer.write(r.stderr)
+    return r.returncode
+
+
+if __name__ == "__main__":
+    sys.exit(main())

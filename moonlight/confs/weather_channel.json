@@ -1,0 +1,9 @@
+{
+  "station_conf": {
+    "network_name": "Weather",
+    "network_long_name": "Local Weather",
+    "network_type": "web",
+    "channel_number": 3,
+    "web_url": "http://localhost:8080/?kiosk=true&r=3&latLonQuery=__WEATHER_ZIP__&latLon=%7B%22lat%22%3A__WEATHER_LAT__%2C%22lon%22%3A__WEATHER_LON__%7D&viewMode=standard&units=us&speed=2.00&mediaPlaying=true&mediaVolume=0.75&current-weather=true&latest-observations=true&hourly-graph=true&regional-forecast=true&local-forecast=true&extended-forecast=true&radar=true&almanac=true&travel=false&hazards=true"
+  }
+}

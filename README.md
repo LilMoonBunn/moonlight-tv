@@ -1,3 +1,24 @@
+# Moonlight TV (a FieldStation42 fork)
+
+**Turn an old PC and an old TV into a cable box**: a TV guide, weather, live cams, an On Demand menu, and channels for the shows you own. Built on [FieldStation42](https://github.com/shane-mason/FieldStation42) by Shane Mason, with thanks. No videos are included: you bring your own.
+
+## Start here (Ubuntu / Debian, about 10 minutes)
+
+```bash
+git clone https://github.com/LilMoonBunn/moonlight-tv ~/FieldStation42
+cd ~/FieldStation42
+bash setup.sh            # add --crt for a 4:3 CRT TV; --help lists the other options
+```
+
+Log out and back in when it finishes. Channel 1 is the guide; the weather and live-cam channels work right away. Then:
+
+1. Add your videos: [docs/moonlight/library.md](docs/moonlight/library.md)
+2. Run `bash moonlight/install.sh` again to switch on your show channels.
+
+Full docs: [MOONLIGHT.md](MOONLIGHT.md) (about the project, hardware, checklist, troubleshooting).
+
+---
+
 # FieldStation42
 
 FieldStation42 turns your Linux computer or Raspberry Pi into a broadcast and cable TV simulator. Instead of picking something to watch, you flip channels. Scheduled programming plays on its own timeline, with commercials, station bumps, and all the in-between stuff that made old-school TV feel alive. Learn more at [fieldstation42.com](https://fieldstation42.com).
@@ -61,6 +82,7 @@ If you're getting value from FieldStation42, consider supporting it on [Patreon]
 ## Contributing
 
 Bug reports, feature requests, and pull requests are welcome. Please open an issue before submitting large changes.
+
 
 
 

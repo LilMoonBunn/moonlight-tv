@@ -1,0 +1,6 @@
+[Unit]
+Description=Extend FieldStation42 schedules to 3 months ahead
+
+[Service]
+Type=oneshot
+ExecStart=%h/.local/bin/extend-schedules.sh 92

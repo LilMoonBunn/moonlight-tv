@@ -72,6 +72,7 @@ class ScheduleQuery:
                 _display_title = normalize_video_title(programming_block.title)
 
             _block = PreviewBlock(_display_title)
+            _block.src = programming_block
             _block.started_earlier = started_earlier
             _block.ends_later = ends_later
             _block.width = remaining_duration.total_seconds()

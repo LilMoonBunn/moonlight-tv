@@ -1,0 +1,12 @@
+[Unit]
+Description=Route audio to the connected HDMI port
+After=graphical-session.target wireplumber.service pipewire-pulse.service
+PartOf=graphical-session.target
+
+[Service]
+ExecStart=%h/.local/bin/hdmi-audio.sh
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=graphical-session.target

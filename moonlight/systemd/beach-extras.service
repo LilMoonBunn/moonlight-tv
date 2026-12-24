@@ -1,0 +1,11 @@
+[Unit]
+Description=Beach cam overlay and music
+After=fs42.service
+
+[Service]
+ExecStart=/usr/bin/python3 %h/.local/bin/beach-extras.py
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=default.target
