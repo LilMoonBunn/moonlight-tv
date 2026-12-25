@@ -230,12 +230,16 @@ def watch_channel():
         last = ch
         time.sleep(0.25)
 
+# Which input devices count as the remote: those whose name starts with this.
+# Default is the author's RUPA G60S PRO; set FS42_REMOTE_NAME to use another remote.
+REMOTE_NAME = os.environ.get("FS42_REMOTE_NAME", "G60S")
+
 def scan(devs):
     open_paths = set(devs.values())
     for d in glob.glob("/sys/class/input/event*"):
         path = "/dev/input/" + os.path.basename(d)
         try:
-            if path not in open_paths and open(d + "/device/name").read().startswith("G60S"):
+            if path not in open_paths and open(d + "/device/name").read().startswith(REMOTE_NAME):
                 fdn = os.open(path, os.O_RDONLY | os.O_NONBLOCK); devs[fdn] = path; dev_name[fdn] = open(d + "/device/name").read().strip()
         except OSError:
             pass
