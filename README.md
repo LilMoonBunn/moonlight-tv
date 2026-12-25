@@ -2,6 +2,15 @@
 
 **Turn an old PC and an old TV into a cable box**: a TV guide, weather, live cams, an On Demand menu, and channels for the shows you own. Built on [FieldStation42](https://github.com/shane-mason/FieldStation42) by Shane Mason, with thanks. No videos are included: you bring your own.
 
+## What it looks like
+
+Screen captures from a real 800x600 CRT setup. The guide and live-cam streams are examples; your own channels will show your own shows.
+
+| TV guide | On Demand |
+|---|---|
+| ![TV guide](docs/screenshots/guide.png) | ![On Demand menu](docs/screenshots/on-demand.png) |
+| ![Park cam channel](docs/screenshots/park-cam.png) | ![Japan live cam channel](docs/screenshots/japan-cam.png) |
+
 ## Start here (Ubuntu / Debian, about 10 minutes)
 
 ```bash
